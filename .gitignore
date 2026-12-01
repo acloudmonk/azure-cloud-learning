@@ -1,0 +1,39 @@
+# Local configuration and Azure CLI profile
+.azure/
+.env
+.env.*
+!.env.example
+*.local.*
+local.settings.json
+secrets/
+credentials.json
+azureCredentials.json
+
+# Keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Azure deployment parameters and Terraform local files
+*.bicepparam
+*.parameters.json
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+!.terraform.lock.hcl
+
+# Local lab output, editors, and operating systems
+artifacts/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -14,7 +14,7 @@ Use the videos for explanations and the Microsoft documentation for current port
 | 2–3 | [Module 2 · Azure architecture, compute, and networking](docs/02-azure-architecture.md) | Resource hierarchy, regions and zones, compute choices, and a worked example tracing HTTPS and private storage traffic. |
 | 4 | [Module 3 · Storage, identity, and access](docs/03-storage-and-identity.md) | Blob, Files, Queues, Tables, access tiers, redundancy, and a worked example using Microsoft Entra ID, RBAC, and managed identity. |
 | 5–6 | [Module 4 · Costs, governance, and monitoring](docs/04-cost-governance-and-monitoring.md) | Worked examples for estimating spending, applying governance, and investigating a slow website. |
-| 7–8 | [Infrastructure as code and guided deployment](docs/05-bicep-and-deployment.md) | A worked Bicep example for deploying a storage account and private container. |
+| 7–8 | [Module 5 · Infrastructure as code and Bicep deployment](docs/05-bicep-and-deployment.md) | Build, preview, and deploy the included Bicep template for a storage account and private container. |
 
 ## Optional hands-on walkthroughs
 
@@ -22,7 +22,7 @@ Use the videos for explanations and the Microsoft documentation for current port
 - [Create and inspect a virtual network with two subnets](labs/04-virtual-network.md)
 - [Upload a blob with Microsoft Entra ID](labs/03-blob-storage.md)
 - [Follow a budget alert and investigate a slowdown](labs/05-cost-and-monitoring.md)
-- [Preview and deploy a Bicep template](docs/05-bicep-and-deployment.md)
+- [Preview and deploy a Bicep template](labs/06-bicep-deployment.md)
 
 If you save your own notes or code in this repository, follow the [Git and GitHub guide](CONTRIBUTING.md).
 

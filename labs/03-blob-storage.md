@@ -10,7 +10,7 @@ Allow 45–60 minutes. Use the Azure portal and an authorized learning subscript
 
 ## Upload and verify
 
-1. In the storage account's **Access control (IAM)**, use or request **Storage Blob Data Contributor** for your signed-in identity at the storage account scope. This allows you to create the first container and upload data. If a new role assignment takes time to apply, refresh and try again. If your account cannot obtain this role, continue with the planning checkpoint and delete the lab group. [Microsoft Entra authorization for Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory)
+1. In the storage account's **Access control (IAM)**, use or request **Storage Blob Data Contributor** for your signed-in identity at the storage account scope. This allows you to create the first container and upload data. If a new role assignment takes time to apply, refresh and try again. If your account cannot obtain this role, skip the upload and delete the lab group. [Microsoft Entra authorization for Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory)
 2. Under **Data storage → Containers**, create a container named `samples` with **Private (no anonymous access)**. Verify that the portal shows **Microsoft Entra user account** as the authentication method when you open the container. [Portal authorization guide](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-data-operations-portal)
 3. Create a plain text file named `hello-azure.txt` containing only `Hello from the Azure storage lab.` Upload it and verify the filename appears in the container. Download the file and compare its contents to the original.
 
@@ -18,4 +18,4 @@ Allow 45–60 minutes. Use the Azure portal and an authorized learning subscript
 
 Open the dedicated lab resource group, confirm the account is the only resource in it, and choose **Delete resource group**. This removes the account and its contents. Wait until the group disappears from the subscription's resource group list.
 
-In `notes/week-04-blob-storage.md`, explain the difference between management and blob data access, describe how you verified the upload, and record whether cleanup succeeded. For the planning checkpoint, describe which role and account settings you would verify before uploading.
+This walkthrough uses two kinds of permissions. Management permissions create and delete the account. The blob data role authorizes reading and writing the contents through Microsoft Entra ID.

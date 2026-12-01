@@ -10,7 +10,7 @@ Set-Location azure-cloud-learning
 ## Make one small change at a time
 
 1. Run `git switch main` and `git pull --ff-only`, then create a descriptive branch with `git switch -c lab/week-01-cloud-concepts`.
-2. Save your answers to `notes/week-01-cloud-concepts.md`. Use fictional examples and keep raw output in the ignored `artifacts/` directory.
+2. If you want to share your study notes, save them to `notes/week-01-cloud-concepts.md`. Use fictional examples and keep raw output in the ignored `artifacts/` directory.
 3. Run `git status --short`, stage the intended file with `git add -- notes/week-01-cloud-concepts.md`, then review `git diff --cached` and `git diff --cached --check`. Confirm the content and filenames are safe to share.
 4. Run `git commit -m "Document week 1 Azure cloud concepts"` and `git push -u origin lab/week-01-cloud-concepts`.
 5. Open a pull request into `main`. Describe what you learned, what you verified, and any cleanup you completed. Review the diff before merging, then delete the feature branch. [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow)

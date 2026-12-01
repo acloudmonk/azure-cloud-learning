@@ -19,4 +19,12 @@ In the club example, a person with the Azure **Contributor** role can manage a s
 
 The [optional Blob Storage walkthrough](../labs/03-blob-storage.md) uses a synthetic file, a private container, and Microsoft Entra sign-in.
 
+## Documentation and videos
+
+| Topic | Microsoft documentation | YouTube |
+| --- | --- | --- |
+| Storage services, access tiers, and redundancy | [Introduction to Azure Storage](https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction) · [Blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview) · [Storage redundancy](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) | [Azure storage account resources](https://www.youtube.com/watch?v=AI2XoRFwqYE) |
+| Microsoft Entra, authentication, and storage permissions | [What is Microsoft Entra?](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) · [Authorize blob access with Entra ID](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory) | [AZ-900 course · Azure storage and identity](https://www.youtube.com/watch?v=EDE7auxyeX8) |
+| Azure RBAC and permission scopes | [Azure RBAC overview](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview) | [Azure Role-Based Access Control Deep Dive](https://www.youtube.com/watch?v=qFoHDTxkQII) |
+
 Continue to [Costs, governance, and monitoring](04-cost-governance-and-monitoring.md).

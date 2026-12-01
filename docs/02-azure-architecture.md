@@ -31,4 +31,12 @@ A **virtual network (VNet)** is a private network in Azure. **Subnets** divide i
 
 In the club example, a visitor opens the public App Service URL over HTTPS. If the app also needs private access to Blob Storage, a supported deployment can use App Service VNet integration for outbound access, a Storage private endpoint, and private DNS. The website's public entry point and the storage account's private connection serve different traffic paths. [Microsoft Learn Azure architecture and services](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/)
 
+## Documentation and videos
+
+| Topic | Microsoft documentation | YouTube |
+| --- | --- | --- |
+| Regions, availability zones, and resource hierarchy | [Azure regions](https://learn.microsoft.com/en-us/azure/reliability/regions-overview) · [Azure Resource Manager and management scopes](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview) | [AZ-900 course · Azure architecture and networking](https://www.youtube.com/watch?v=OWmC6K1O6lo) |
+| Virtual machines, App Service, containers, and Functions | [Choose an Azure compute service](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree) | [Core Azure compute resources](https://www.youtube.com/watch?v=yKDSAYDLGrI) |
+| Virtual networks, subnets, and private endpoints | [Azure Virtual Network overview](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview) · [Private endpoint overview](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview) | [Core Azure networking resources](https://www.youtube.com/watch?v=aNK0C9Oj2sg) · [Public and private endpoints](https://www.youtube.com/watch?v=bPNkXwRFsek) |
+
 Continue to [Storage, identity, and access](03-storage-and-identity.md).

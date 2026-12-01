@@ -56,3 +56,11 @@ az deployment group create --resource-group $labGroup --template-file main.bicep
 ```
 
 Once your data role is in place, upload a synthetic file and download it again to verify the contents. Use the [Blob Storage verification steps](../labs/03-blob-storage.md) for the portal workflow. Check that the group is the dedicated deployment lab group, delete it, and verify that `az group exists --name $labGroup` returns `false`. [Deploy Bicep with Azure CLI](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli) · [Preview changes with what-if](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if)
+
+## Documentation and videos
+
+| Topic | Microsoft documentation | YouTube |
+| --- | --- | --- |
+| Infrastructure as code, ARM, and Bicep | [What is Bicep?](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview) | [Microsoft Learn Live · Introduction to infrastructure as code using Bicep](https://www.youtube.com/watch?v=MP60ND7Upn4) |
+| Write and deploy a template | [Deploy Bicep files with Azure CLI](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli) | [Microsoft Learn Live · Build your first Bicep template](https://www.youtube.com/watch?v=jncLNpZzDz0) |
+| Preview changes before deployment | [Bicep what-if reference](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if) | [Microsoft Learn Live · Preview Azure deployment changes using what-if](https://www.youtube.com/watch?v=njcJM6Rb5Qk) |

@@ -26,4 +26,13 @@ After deployment, **Cost Analysis** shows spending grouped by dimensions such as
 
 Metrics are numerical measurements sampled over time. Logs are records that can contain details about individual events. Alerts can notify you when a metric or log query meets a condition. For a slow website, start with the application's response times and error rates, then correlate the time window with management changes and service incidents. [Microsoft Learn Azure management and governance](https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/)
 
+## Documentation and videos
+
+| Topic | Microsoft documentation | YouTube |
+| --- | --- | --- |
+| Cost estimates, Cost Analysis, and budgets | [Azure pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/) · [Create and manage budgets](https://learn.microsoft.com/en-us/azure/cost-management/tutorial-acm-create-budgets) | [Azure Cost Management](https://www.youtube.com/watch?v=FoBjC9CAF08) · [Creating Azure Budgets](https://www.youtube.com/watch?v=MRWR_9JMsF4) |
+| Policy, resource locks, and tags | [Azure Policy overview](https://learn.microsoft.com/en-us/azure/governance/policy/overview) · [Resource locks](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources) · [Resource tags](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources) | [AZ-900 course · Azure management and governance](https://www.youtube.com/watch?v=dHdvHqKCPHw) |
+| Metrics, logs, and management events | [Azure Monitor overview](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview) · [Azure Activity Log](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log) | [Azure Monitor walkthrough](https://www.youtube.com/watch?v=v68jL-l9Fww) |
+| Service incidents and recommendations | [Azure Service Health](https://learn.microsoft.com/en-us/azure/service-health/overview) · [Azure Advisor](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview) | [Azure Monitor, Advisor, and Service Health explained](https://www.youtube.com/watch?v=H3jqS21f3MY) |
+
 Continue to [Infrastructure as code and guided deployment](05-bicep-and-deployment.md).

@@ -30,4 +30,12 @@ A club has one developer and expects a traffic spike during registration week. F
 
 Azure charges according to the selected service and plan. A storage account can meter data stored, operations, and data transfer. A dedicated App Service plan can charge for provisioned instances even during quiet hours. In the club example, adding instances for registration can increase the hosting bill. Scaling in afterward reduces the number of billed instances. **Serverless** services such as Azure Functions can run code in response to events on managed infrastructure. Billing and scaling depend on the hosting plan. [App Service hosting plans](https://learn.microsoft.com/en-us/azure/app-service/overview-hosting-plans) · [Microsoft Learn cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/)
 
+## Documentation and videos
+
+| Topic | Microsoft documentation | YouTube |
+| --- | --- | --- |
+| Cloud models, shared responsibility, and consumption pricing | [Describe cloud computing](https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/) · [Shared responsibility in Azure](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility) | [Describe cloud computing](https://www.youtube.com/watch?v=eyARz0pXhPs) |
+| IaaS, PaaS, and SaaS | [Describe cloud service types](https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/) | [AZ-900 course · Cloud fundamentals](https://www.youtube.com/watch?v=lVccy2Nw70M) |
+| Scaling, elasticity, and availability | [Describe the benefits of using cloud services](https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/) | [Benefits of high availability and scalability in the cloud](https://www.youtube.com/watch?v=JRbhGzGzoOA) |
+
 Continue to [Azure architecture, compute, and networking](../docs/02-azure-architecture.md).

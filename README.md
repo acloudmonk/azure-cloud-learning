@@ -2,7 +2,9 @@
 
 Learn Azure from the beginning in eight weeks at about 4–6 hours per week. Weeks 1–6 cover the Azure Fundamentals (AZ-900) domains. Weeks 7–8 apply them in a small deployment you can reproduce. The certification exam is optional.
 
-**Start with [Cloud concepts](labs/01-cloud-concepts.md).** Each chapter explains the concepts and shows how they apply to a student club website or its storage. You can read every chapter without an Azure subscription.
+**Start with [Cloud concepts](labs/01-cloud-concepts.md).** Each chapter explains the concepts, shows how they apply to a student club website or its storage, and pairs each topic with Microsoft documentation and a YouTube video. You can read every chapter without an Azure subscription.
+
+Use the videos for explanations and the Microsoft documentation for current portal steps and settings.
 
 ## Roadmap
 

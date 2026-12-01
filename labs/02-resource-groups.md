@@ -32,4 +32,4 @@ az group delete --name $labGroup
 az group exists --name $labGroup
 ```
 
-In `notes/week-02-resource-groups.md`, draw the Azure resource hierarchy, explain what a resource group groups together, and record whether cleanup succeeded. Use placeholders for account information and resource names. [Azure CLI resource group reference](https://learn.microsoft.com/en-us/cli/azure/group/)
+The resource group held the metadata you inspected in the portal. An empty group has no workloads inside it, and deleting a nonempty group also deletes its resources. [Azure CLI resource group reference](https://learn.microsoft.com/en-us/cli/azure/group/)

@@ -12,7 +12,7 @@ Use the videos for explanations and the Microsoft documentation for current port
 | --- | --- | --- |
 | 1 | [Cloud concepts](labs/01-cloud-concepts.md) | Cloud models, shared responsibility, IaaS/PaaS/SaaS, scaling, and cloud charges. |
 | 2–3 | [Module 2 · Azure architecture, compute, and networking](docs/02-azure-architecture.md) | Resource hierarchy, regions and zones, compute choices, and a worked example tracing HTTPS and private storage traffic. |
-| 4 | [Storage, identity, and access](docs/03-storage-and-identity.md) | Blob, Files, Queues, Tables, redundancy, Microsoft Entra ID, and RBAC. |
+| 4 | [Module 3 · Storage, identity, and access](docs/03-storage-and-identity.md) | Blob, Files, Queues, Tables, access tiers, redundancy, and a worked example using Microsoft Entra ID, RBAC, and managed identity. |
 | 5–6 | [Costs, governance, and monitoring](docs/04-cost-governance-and-monitoring.md) | Cost estimates, budgets, resource governance, and how to trace a problem. |
 | 7–8 | [Infrastructure as code and guided deployment](docs/05-bicep-and-deployment.md) | A worked Bicep example for deploying a storage account and private container. |
 

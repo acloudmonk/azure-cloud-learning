@@ -10,9 +10,9 @@ Allow 45–60 minutes. Use the Azure portal and an authorized learning subscript
 
 ## Upload and verify
 
-1. In the storage account's **Access control (IAM)**, use or request **Storage Blob Data Contributor** for your signed-in identity at the storage account scope. This allows you to create the first container and upload data. If a new role assignment takes time to apply, refresh and try again. If your account cannot obtain this role, skip the upload and delete the lab group. [Microsoft Entra authorization for Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory)
+1. In the storage account's **Access control (IAM)**, use or request **Storage Blob Data Contributor** for your signed-in identity at the storage account scope. This allows you to create the first container and upload data. You also need at least the Azure Resource Manager **Reader** role on the storage account to navigate to it in the portal. If a new role assignment takes time to apply, refresh and try again. If you cannot obtain the roles, skip the upload and delete the lab group. [Assign a blob data role](https://learn.microsoft.com/en-us/azure/storage/blobs/assign-azure-role-data-access)
 2. Under **Data storage → Containers**, create a container named `samples` with **Private (no anonymous access)**. Verify that the portal shows **Microsoft Entra user account** as the authentication method when you open the container. [Portal authorization guide](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-data-operations-portal)
-3. Create a plain text file named `hello-azure.txt` containing only `Hello from the Azure storage lab.` Upload it and verify the filename appears in the container. Download the file and compare its contents to the original.
+3. Create a plain text file named `hello-azure.txt` containing only `Hello from the Azure storage lab.` Upload it and verify the filename appears in the container. Download the file and compare its contents to the original. The portal should still show **Microsoft Entra user account** as the authentication method. If you get an error, check the identity and role before changing any access settings. [Module 3 troubleshooting](../docs/03-storage-and-identity.md#trace-an-access-problem)
 
 ## Clean up and record the result
 

@@ -11,7 +11,7 @@ Use the videos for explanations and the Microsoft documentation for current port
 | Week | Chapter | What it covers |
 | --- | --- | --- |
 | 1 | [Cloud concepts](labs/01-cloud-concepts.md) | Cloud models, shared responsibility, IaaS/PaaS/SaaS, scaling, and cloud charges. |
-| 2–3 | [Azure architecture, compute, and networking](docs/02-azure-architecture.md) | Resource hierarchy, regions and zones, compute choices, and how traffic reaches an application. |
+| 2–3 | [Module 2 · Azure architecture, compute, and networking](docs/02-azure-architecture.md) | Resource hierarchy, regions and zones, compute choices, and a worked example tracing HTTPS and private storage traffic. |
 | 4 | [Storage, identity, and access](docs/03-storage-and-identity.md) | Blob, Files, Queues, Tables, redundancy, Microsoft Entra ID, and RBAC. |
 | 5–6 | [Costs, governance, and monitoring](docs/04-cost-governance-and-monitoring.md) | Cost estimates, budgets, resource governance, and how to trace a problem. |
 | 7–8 | [Infrastructure as code and guided deployment](docs/05-bicep-and-deployment.md) | A worked Bicep example for deploying a storage account and private container. |
@@ -19,6 +19,7 @@ Use the videos for explanations and the Microsoft documentation for current port
 ## Optional hands-on walkthroughs
 
 - [Create and delete an Azure resource group](labs/02-resource-groups.md)
+- [Create and inspect a virtual network with two subnets](labs/04-virtual-network.md)
 - [Upload a blob with Microsoft Entra ID](labs/03-blob-storage.md)
 - [Preview and deploy a Bicep template](docs/05-bicep-and-deployment.md)
 
